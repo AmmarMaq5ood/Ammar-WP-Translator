@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build
+build/
+dist/
+*.spec
+
+# IDEs
+.vscode/
+.idea/
+
+# Temp files
+*.log
+test_sample.php
+verify_*.py
+*.pot
+*.po
+*.mo
